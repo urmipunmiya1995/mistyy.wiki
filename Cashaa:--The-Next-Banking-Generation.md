@@ -63,4 +63,3 @@ By this time, Cashaa conducted AML & KYC compliance checks and listed itself ove
 
 Thus, Cashaa is growing at a very fast rate! In the year 2019, it is going to launch Cashaa banking application (Wallet) in India and seeks to expand Cashaa banking services to Southeast Asia & Africa! Therefore, Cashaa has a well-set roadmap that will definitely make it a big hit in the banking market across the globe!
 
-[For more info](https://cashaaknights.com/)
