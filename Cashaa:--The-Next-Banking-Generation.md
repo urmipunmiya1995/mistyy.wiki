@@ -1,4 +1,4 @@
-# Cashaa: Journey so far!
+# [Cashaa: Journey so far!](https://cashaaknights.com/cashaa-journey-so-far/)
 ![](https://cashaaknights.com/wp-content/uploads/2018/05/cashaa4.jpeg)
 
 It’s not difficult to believe that Cashaa, in a very short span of time established itself amongst the top 100 blockchain firms in the world. It started with a vision of transforming the current banking system completely thereby conducted a survey and found that about 2.5 billion people worldwide are unbanked, while a further 1 billion are underbanked.
